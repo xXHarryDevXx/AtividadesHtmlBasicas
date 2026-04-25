@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Questão 7</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    </head>
+    <body>
+        <h1>Cadastro de Desenvolvedor</h1>
+
+        <form action="#" method="post">
+            <div>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            </div><br>
+
+            <div>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="exemplo@ufra.edu.br" required>
+            </div><br>
+
+            <div>
+                <label for="senha">Senha:</label><br>
+                <input type="password" id="senha" name="senha" required>
+            </div><br>
+
+            <div>
+                <label for="data_nasc">Data de Nascimento:</label><br>
+                <input type="date" id="data_nasc" name="data_nasc">
+            </div><br>
+
+            <div>
+                <label for="curso">Selecione seu Curso:</label><br>
+                <select id="curso" name="curso">
+                    <option value="si">Sistemas de Informação</option>
+                    <option value="cc">Ciência da Computação</option>
+                    <option value="eng">Engenharia de Software</option>
+                </select>
+            </div><br>
+
+            <div>
+                <p>Turno preferencial (Radio):</p>
+                <input type="radio" id="manha" name="turno" value="manha">
+                <label for="manha">Manhã</label><br>
+                <input type="radio" id="tarde" name="turno" value="tarde">
+                <label for="tarde">Tarde</label>
+            </div><br>
+
+            <div>
+                <p>Tecnologias de interesse (Checkbox):</p>
+                <input type="checkbox" id="html" name="tech" value="html">
+                <label for="html">HTML/CSS</label><br>
+                <input type="checkbox" id="js" name="tech" value="js">
+                <label for="js">JavaScript</label>
+            </div><br>
+
+            <button type="submit">Enviar Cadastro</button>
+            <button type="reset">Limpar Formulário</button>
+
+        </form>
+    </body>
+</html>
