@@ -1,0 +1,188 @@
+_<!DOCTYPE html>
+<html>
+    <head>
+        <title>Questão 8</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <style>
+            body {
+                background-color: #f5f5f5;
+            }
+            h1 {
+                text-align: center;
+                color: #003366;
+                font-family: Arial, sans-serif;
+            }
+            p {
+                text-align: justify;
+                font-size: 16px;
+                line-height: 1.5;
+            }
+            .card {
+                background-color: white;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                padding: 20px;
+                margin-bottom: 15px;
+            }
+            ul#menu {
+                list-style: none;
+                display: flex;
+                gap: 15px;
+            }
+            a {
+                color: #003366;
+                text-decoration: none;
+            }
+            a:hover {
+                color: #0055a5;
+            }
+            a:visited {
+                color: #003366;
+            }
+            #tabela-dados {
+                width: 100%;
+                border-collapse: collapse;
+                border: 1px solid #ccc;
+            }
+            #tabela-dados th,
+            #tabela-dados td {
+                border: 1px solid #ccc;
+                padding: 10px;
+            }
+            #tabela-dados th {
+                background-color: #003366;
+                color: white;
+            }
+            #tabela-dados tr:nth-child(even) {
+                background-color: #f0f4fb;
+            }
+            #container-flex {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 15px;
+            }
+            #container-flex > * {
+                flex: 1 1 0;
+                min-width: 120px;
+                background-color: white;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                padding: 15px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+        <h1>Portal de Tecnologia UFRA</h1>
+        <p>Inovação e Desenvolvimento no Campus Capitão Poço</p>
+        
+        <nav>
+            <ul id="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Projetos</a></li>
+                <li><a href="#">Eventos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Últimas Notícias</h2>
+
+        <article>
+            <h3>HACKUFRA 2026: Abertura das Inscrições</h3>
+            <p><small>Publicado em: 24 de Abril de 2026</small></p>
+            <p>
+                Estão abertas as inscrições para a maior competição de programação da região. 
+                Prepare sua equipe e venha resolver desafios reais de lógica e desenvolvimento.
+            </p>
+            <a href="#">Ler mais...</a>
+        </article>
+
+        <br>
+
+        <article>
+            <h3>Avanços na Fonoteca Virtual</h3>
+            <p><small>Publicado em: 20 de Abril de 2026</small></p>
+            <p>
+                O projeto de bioacústica da UFRA agora conta com integração total entre 
+                <strong>Supabase</strong> e <strong>RStudio</strong> para geração de espectrogramas.
+            </p>
+            <a href="#">Ler mais...</a>
+        </article>
+    </section>
+
+    <section class="card">
+        <h2>Dados de Exemplo</h2>
+        <table id="tabela-dados">
+            <thead>
+                <tr>
+                    <th>Nome do Projeto</th>
+                    <th>Responsável</th>
+                    <th>Status</th>
+                    <th>Entrega</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Bioacústica Digital</td>
+                    <td>Jhyrson Nascimento</td>
+                    <td>Em andamento</td>
+                    <td>30/06/2026</td>
+                </tr>
+                <tr>
+                    <td>Portal UFRA</td>
+                    <td>Ana Silva</td>
+                    <td>Concluído</td>
+                    <td>12/04/2026</td>
+                </tr>
+                <tr>
+                    <td>Estudo de RStudio</td>
+                    <td>Bruno Lima</td>
+                    <td>Planejado</td>
+                    <td>15/08/2026</td>
+                </tr>
+                <tr>
+                    <td>Integração Supabase</td>
+                    <td>Maria Costa</td>
+                    <td>Em revisão</td>
+                    <td>05/07/2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="card">
+        <h2>Layout Flexbox</h2>
+        <div id="container-flex">
+            <div>Item 1</div>
+            <div>Item 2</div>
+            <div>Item 3</div>
+        </div>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h3>Sobre o Autor</h3>
+        <p>Jhyrson Nascimento é estudante de Sistemas de Informação e desenvolvedor apaixonado por bioacústica e IA.</p>
+        
+        <h3>Links Úteis</h3>
+        <ul>
+            <li><a href="https://novo.ufra.edu.br/" target="_blank">Portal UFRA</a></li>
+            <li><a href="#">Documentação do SonosBio</a></li>
+        </ul>
+    </aside>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Blog Tech UFRA. Todos os direitos reservados.</p>
+        <p><small>Desenvolvido durante as aulas de Desenvolvimento Web.</small></p>
+    </footer>
+    </body>
+</html>
